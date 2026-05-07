@@ -1,0 +1,4 @@
+interface:
+  display_name: "Embedded STM32 Labs Windows"
+  short_description: "STM32 lab automation for Windows"
+  default_prompt: "Use this skill to complete a SWJTU STM32 embedded experiment on Windows with command-line build, flash, serial testing, operation guide, and report draft."
